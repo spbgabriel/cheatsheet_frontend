@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    
+    <title>Front-end cheatsheet</title>
+</head>
+<body>
+    <header>
+        <h1>Front-End cheatsheet</h1>
+        <nav>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+            <form>
+                <input type="text" placeholder="Search tags...">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+            </form>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="language_title">HTML</h2>
+        <h3 class="language_subtitle">Document structure</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>TAG</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">< DOCTYPE HTML5 ></td>
+                        <td>Tells the browser this is an HTML5 document.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< html ><br>< /html ></td>
+                        <td>The root element that wraps all your content.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< head ><br>< /head ></td>
+                        <td>Contains "behind-the-scenes" info (metadata, titles, CSS links).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< body ><br>< /body ></td>
+                        <td>Everything inside here is what actually shows up on the screen.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< footer ><br>< /footer ></td>
+                        <td>Info stored in the bottom of the page.</td>
+                    </tr>
+                </tbody>
+            </table>
+        <h3 class="language_subtitle">Text basics</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>TAG</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">< h1 >< /h1 ><br>to<br>< h6 >< /h6 ></td>
+                        <td>Headings. <em>< h1 ></em> is the big boss (main title), <em>< h6 ></em> is the smallest.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< p ><br>< /p ></td>
+                        <td>Paragraph. Your standard block of text.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< br ></td>
+                        <td>A simple line break (it doesn't need a closing tag).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< strong ><br>< /strong ></td>
+                        <td>Turn the text to bold.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< em ><br>< /em ></td>
+                        <td>Makes the text italic.</td>
+                    </tr>
+                </tbody>
+            </table>
+        <h3 class="language_subtitle">Lists</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>TAG</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">< ul ><br>< /ul ></td>
+                        <td>Unordered List (bullet points).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< ol ><br>< /ol ></td>
+                        <td>Ordered List (1, 2, 3...).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< li ><br>< /li ></td>
+                        <td>List Item (goes inside &lt;ul&gt; or &lt;ol&gt;).</td>
+                    </tr>
+                </tbody>
+            </table>
+        <h3 class="language_subtitle">Links and media</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>TAG</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">< a ><br>< /a ></td>
+                        <td>Creates a hyperlink to another page. (Attribute: href="url")</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< img ></td>
+                        <td>Displays an image. (Attribute: src="url"). Don't forget the alt attribute for accessibility!</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< div ><br>< /div ></td>
+                        <td>A generic container used to group elements for styling.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< span ><br>< /span ></td>
+                        <td>An inline container for styling specific bits of text.</td>
+                    </tr>
+                </tbody>
+            </table>
+        <h3 class="language_subtitle">Forms and inputs</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>TAG</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">< form ><br>< /form ></td>
+                        <td>The wrapper for your interactive area.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< input ></td>
+                        <td>The field where users type (can be type="text", "password", "email", etc.).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< button ><br>< /button ></td>
+                        <td>A clickable button.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">< label ><br>< /label ></td>
+                        <td>Provides a caption for an input (crucial for accessibility).</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+        <h2 class="language_title" id="css">CSS</h2>
+        <h3 class="language_subtitle">The Box Model (foundation)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>PROPERTY</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">width / height</td>
+                        <td>Sets the size of the element.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">padding</td>
+                        <td>Space inside the border (between text and the edge).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">margin</td>
+                        <td>Space outside the border (pushes other elements away).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">border</td>
+                        <td>The line around the element (e.g., 1px solid #eee).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">box-sizing</td>
+                        <td>Set this to border-box to make math easier.</td>
+                    </tr>
+                </tbody>
+            </table>
+        <h3 class="language_subtitle">Typography (The "Modern" Feel)</h3>
+            <table>   
+                <thead>
+                    <tr>
+                        <th>PROPERTY</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">font-family</td>
+                        <td>Defines the typeface (use sans-serif for that clean look).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">font-size</td>
+                        <td>Use rem or px (e.g., 1rem is standard, 1.2rem for headers).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">font-weight</td>
+                        <td>How thick the letters are (300 for light, 400 for normal, 700 for bold).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">line-height</td>
+                        <td>The space between lines. Aim for 1.5 or 1.6 for readability.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">letter-spacing</td>
+                        <td>Adding a tiny bit (e.g., 0.02em) can make headers look high-end.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">text-align</td>
+                        <td>left, center, right, or justify.</td>
+                    </tr>
+                </tbody>
+            </table>
+        <h3 class="language_subtitle">Layout (Flexbox Basics)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>PROPERTY</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">display: flex;</td>
+                        <td>Turns the container into a flexbox.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">justify-content</td>
+                        <td>Moves items horizontally (center, space-between, flex-start).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">align-items</td>
+                        <td>Moves items vertically (center, stretch).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">gap</td>
+                        <td>The easiest way to add space between items (e.g., gap: 20px;).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">flex-direction</td>
+                        <td>Set to column to stack items vertically.</td>
+                    </tr>
+                </tbody>
+            </table>
+        <h3 class="language_subtitle">Aesthetics & Colors</h3>
+            <table>   
+                <thead>
+                    <tr>
+                        <th>PROPERTY</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">color</td>
+                        <td>Changes the text color.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">background-color</td>
+                        <td>Changes the background of the element.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">border-radius</td>
+                        <td>Rounds the corners. Use 4px for a "sharp" modern look or 12px for a "soft" mobile-app look.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">opacity</td>
+                        <td>Sets transparency (from 0 to 1).</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">box-shadow</td>
+                        <td>Adds depth. For minimalism, use very light shadows:<br> box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);</td>
+                    </tr>
+                </tbody>
+            </table>
+        <h3 class="language_subtitle">Positioning</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>PROPERTY</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="tag_name">position: relative;</td>
+                        <td>The element stays in the flow, but you can nudge it.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">position: absolute;</td>
+                        <td>Pulls the element out of the flow to place it anywhere inside a "relative" parent.</td>
+                    </tr>
+                    <tr>
+                        <td class="tag_name">position: fixed;</td>
+                        <td>Sticks the element to the screen (perfect for a "sticky" navigation bar).</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+    </main>
+
+</body>
+<footer></footer>
+</html>
